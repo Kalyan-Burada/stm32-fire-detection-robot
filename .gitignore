@@ -1,0 +1,11 @@
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+build/
+Debug/
+Release/
+.settings/
+.idea/
+.vscode/
